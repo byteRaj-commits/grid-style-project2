@@ -19,8 +19,7 @@
 }
 
 .item{
-    height: 100px;
-    width: 100px;
+   
     background-color:rgb(229, 145, 145);
     border: 5px solid rgb(50, 50, 96);
     display: flex;
